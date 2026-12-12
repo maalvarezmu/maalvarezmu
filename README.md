@@ -43,12 +43,14 @@ Estudiante de Ingeniería de Sistemas e Informática en la Universidad Nacional 
 
 **Cloud & Herramientas**
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjUgMTNoMTEuMmEzLjMgMy4zIDAgMCAwIC40LTYuNkE1IDUgMCAwIDAgOC4zIDVhNCA0IDAgMCAwLTEuOCA4ek0zIDE1LjhjNS4zIDMuMiAxMi4yIDMuMiAxNy41LjJsLTEuOS0uNS40LTEuMyAzLjYgMS0xLjEgMy41LTEuMy0uNC42LTEuN2MtNS43IDMuMy0xMyAzLjMtMTguNi0uMmwuOC0uNnoiLz48L3N2Zz4=)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Proyectos
 
-- **[nexacloud-alb-layer](https://github.com/maalvarezmu/nexacloud-alb-layer)** — Capa de balanceo de carga en AWS para la migración de una intranet: Application Load Balancer público con reparto ponderado entre dos instancias EC2 y una función Lambda que sirve una página de error estática desde un bucket S3 privado, con security groups encadenados. AWS (ALB, EC2, Lambda, S3), Python, Bash.
-- **[ecommerce-php-mysql](https://github.com/maalvarezmu/ecommerce-php-mysql)** — Plataforma de e-commerce full-stack con autenticación segura (contraseñas encriptadas, protección contra inyección SQL), carrito de compras, flujo de checkout y panel de administración. PHP, MySQL, Tailwind CSS.
-- **[chivas-ticket-booking-system](https://github.com/maalvarezmu/chivas-ticket-booking-system)** — Sistema de reservas para viajes intermunicipales en chivas: control de acceso por roles (administrador/usuario), gestión de flota e itinerarios, compra y cancelación de tiquetes con reembolsos. Node.js, EJS, MySQL.
-- **[wordle-trie](https://github.com/maalvarezmu/wordle-trie)** — Clon de Wordle con motor de validación de palabras construido sobre un Trie propio, sin librerías externas. JavaScript, Vite.
+- **[url-shortener-gcp-terraform](https://github.com/maalvarezmu/url-shortener-gcp-terraform)** — Infraestructura como código para un acortador de URLs en producción sobre GCP: servicios serverless en Cloud Run con mínimo privilegio, conexión privada a Cloud SQL PostgreSQL vía socket Unix, secretos aleatorios en Secret Manager, buildpacks sin Dockerfile y CI bloqueante (`ruff`, `pip-audit`). Terraform, GCP, GitHub Actions, Python.
+- **[nexacloud-alb-layer](https://github.com/maalvarezmu/nexacloud-alb-layer)** — Capa de balanceo de carga en AWS para migración de intranet: Application Load Balancer público con reparto ponderado entre dos EC2 y Lambda sirviendo página de error desde S3 privado con security groups encadenados. AWS (ALB, EC2, Lambda, S3), Python, Bash.
+- **[ecommerce-php-mysql](https://github.com/maalvarezmu/ecommerce-php-mysql)** — E-commerce full-stack con autenticación segura, carrito de compras, checkout y panel de administración. PHP, MySQL, Tailwind CSS.
+- **[chivas-ticket-booking-system](https://github.com/maalvarezmu/chivas-ticket-booking-system)** — Sistema de reservas para viajes intermunicipales con control de acceso por roles, gestión de flota e itinerarios, compra y reembolso de tiquetes. Node.js, EJS, MySQL.
+- **[wordle-trie](https://github.com/maalvarezmu/wordle-trie)** — Clon de Wordle con motor de validación de palabras implementado sobre un Trie propio, sin librerías externas. JavaScript, Vite.
